@@ -4,6 +4,24 @@ Versions are `major.minor.patch.build`. The same notes appear inside the app
 under **Settings ▸ About**, and in the card GradeCore shows the first time it
 runs after an update.
 
+## v1.0.0.36
+
+**Always on top, student photos on every list, and names in capitals.**
+
+- **Always on top.** A pin button beside the moon in the top bar keeps
+  GradeCore in front of every other window — Excel included — even while you
+  click in the other app. Press it again to let other windows cover
+  GradeCore. It is remembered the next time GradeCore opens.
+- **Student photos on the lists.** A student's photo now shows beside their
+  name on Students, the class roster, Grades, score entry, attendance, Top
+  Performers, groupings, the dashboard and search — with their initials when
+  there is no photo.
+- **Student names in capitals.** Names are written in capitals everywhere —
+  class records, grade sheets, exports and slips — however they were typed
+  or imported, ñ included. Names already saved in small letters are
+  converted the first time this version opens, and the name boxes type in
+  capitals.
+
 ## v1.0.0.35
 
 **Grade emails send in the background.**
